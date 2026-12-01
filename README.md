@@ -5,11 +5,15 @@ software overnight, with a human approving what gets built and reviewing every p
 
 **Live page:** https://trysac.github.io/autonomous-software-factory/
 
-Figures as of 2026-11-18, recomputed from the factory's ledger.
+<!-- fabrica:kpis:start -->
+Figures as of 2026-12-01, read from GitHub and the factory's ledger (the same numbers as [the portfolio](https://josemiguelgomez.dev/en/)):
 
-- 374 tested and audited open-source projects delivered as pull requests, measured on four model providers.
-- 82 % of all 405 work items (projects, relaunches and modules) delivered with no human fix (334). Every hand fix
-  is recorded as an intervention (60 so far) and excluded from that rate.
+- **374 projects** built by the factory, public on GitHub under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic.
+- **82% delivered with no human fix** (334 of 405 work items: projects, relaunches and modules; ledger closed 2026-11-18). Every hand fix is recorded as an intervention (60 so far) and excluded from that rate.
+<!-- fabrica:kpis:end -->
+
+Per-line figures from the ledger closed 2026-11-18:
+
 - Anthropic: 100 of 100 utilities delivered, all with no human fix, USD 0.94 of API cost per project.
 - Gemini: 100 of 100 delivered, 81 with no human fix, USD 0.27 per project.
 - DeepSeek: 100 of 100 delivered, 96 with no human fix, USD 0.12 per project; calls only in DeepSeek's off-peak
