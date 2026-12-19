@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Autonomous Software Factory · José Miguel Gómez</title>
-<meta name="description" content="A case study by José Miguel Gómez: an autonomous software factory he designed and operates, with 374 tested and audited open-source projects delivered across four model providers.">
+<meta name="description" content="A case study by José Miguel Gómez: an autonomous software factory he designed and operates, with 532 tested and audited projects delivered (495 open source) across four model providers.">
 <meta property="og:title" content="Autonomous Software Factory · José Miguel Gómez">
-<meta property="og:description" content="374 tested and audited open-source projects, 82% of the work delivered with no human fix, measured on four model providers. A case study in AI engineering.">
+<meta property="og:description" content="532 tested and audited projects (495 open source), 83% of the work delivered with no human fix, measured on four model providers. A case study in AI engineering.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://trysac.github.io/autonomous-software-factory/">
 <meta property="og:image" content="https://trysac.github.io/autonomous-software-factory/og.png">
@@ -16,7 +16,7 @@
 <meta name="author" content="José Miguel Gómez">
 <meta property="article:author" content="https://www.linkedin.com/in/jose-miguel-gomez-architect">
 <meta property="article:published_time" content="2026-11-06T03:25:20-05:00">
-<meta property="article:modified_time" content="2026-11-18T19:14:43-05:00">
+<meta property="article:modified_time" content="2026-12-18T23:07:58-05:00">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://trysac.github.io/autonomous-software-factory/og.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -73,6 +73,7 @@ h1 em { font-style: normal; background: linear-gradient(90deg, var(--accent), va
 .btn.primary { background: var(--accent); color: var(--on-accent); border-color: transparent; box-shadow: 0 8px 28px -10px color-mix(in srgb, var(--accent) 80%, transparent); }
 .btn.ghost { background: transparent; }
 .btn:hover { text-decoration: none; transform: translateY(-1px); filter: brightness(1.06); }
+.tagline { margin: 14px 0 0; font-size: clamp(19px, 2.3vw, 22px); font-weight: 600; color: var(--text); max-width: 620px; }
 .byline { margin: 0 0 18px; font-size: 16px; color: var(--muted); }
 .byline strong { display: block; color: var(--text); font-size: clamp(20px, 2.2vw, 24px); font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 30px; }
@@ -176,6 +177,7 @@ h2 { font-size: clamp(27px, 3.4vw, 38px); letter-spacing: -0.025em; margin: 0 0 
 .shows div { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; }
 .shows h3 { margin: 0 0 6px; font-size: 17px; }
 .shows p { margin: 0; color: var(--muted); font-size: 15px; }
+.shows + .sub { margin-top: 18px; }
 
 .tag { display: inline-block; font: 600 11px/1 "JetBrains Mono", monospace; padding: 5px 7px; border-radius: 6px; margin: 2px 4px 2px 0; border: 1px solid var(--line); color: var(--muted); }
 .tag.ok { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 40%, transparent); }
@@ -220,11 +222,12 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 13px; border-top:
   <div class="wrap">
     <a class="brand" href="#">Autonomous <span>Software Factory</span></a>
     <nav aria-label="Sections">
-      <a class="opt" href="#large">Large systems</a>
       <a class="opt" href="#how">How it works</a>
-      <a class="opt" href="#case">Case study</a>
+      <a class="opt" href="#existing">Existing code</a>
+      <a class="opt" href="#large">Large systems</a>
       <a class="opt" href="#compare">Providers</a>
       <a class="opt" href="catalog.html">Catalog</a>
+      <a class="opt" href="https://josemiguelgomez.dev">Portfolio</a>
       <a class="hire" href="mailto:jmgomezsac@gmail.com">Contact me</a>
     </nav>
   </div>
@@ -234,17 +237,18 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 13px; border-top:
 <div class="hero">
   <div class="wrap">
     <div>
-      <p class="byline"><strong>José Miguel Gómez</strong> Senior Software Engineer and AI Engineer. Open to senior roles and consulting.</p>
-      <span class="eyebrow"><i class="pulse" aria-hidden="true"></i>Portfolio case study · figures as of 2026-11-18</span>
+      <p class="byline"><strong>José Miguel Gómez</strong> Senior Software Engineer and AI Engineer. Open to senior engineering roles and consulting.</p>
+      <span class="eyebrow"><i class="pulse" aria-hidden="true"></i>Portfolio case study · figures as of 2026-12-18</span>
       <h1>Software that ships <em>while you sleep</em>.</h1>
-      <p class="lead">An autonomous software factory I designed and operate: 374 tested and audited open-source projects, 82% of the work delivered with no human fix, across four model providers.</p>
+      <p class="tagline">I design the guardrails that make AI-written code safe to ship.</p>
+      <p class="lead">An autonomous software factory I designed and operate: 532 tested and audited projects, 495 of them open source, 83% of the work delivered with no human fix, across four model providers.</p>
       <div class="cta">
         <a class="btn primary" href="mailto:jmgomezsac@gmail.com">Contact me</a>
         <a class="btn ghost" href="https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory">See the code</a>
       </div>
       <div class="stats">
-        <div class="stat"><b data-count="374">374</b><span>open-source projects delivered as pull requests</span></div>
-        <div class="stat"><b data-count="82" data-suffix="%">82%</b><span>of 405 work items (projects, relaunches and modules) delivered with no human intervention</span></div>
+        <div class="stat"><b data-count="532">532</b><span>projects delivered as pull requests, 495 of them open source; the other 37 are multi-module SaaS products kept private</span></div>
+        <div class="stat"><b data-count="83" data-suffix="%">83%</b><span>of 828 work items (each project, rebuild or module the factory took on) delivered with no human intervention</span></div>
         <div class="stat"><b data-count="10">10</b><span>large systems, from a SQL engine to a WebAssembly interpreter</span></div>
       </div>
     </div>
@@ -265,27 +269,6 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 13px; border-top:
     </div>
   </div>
 </div>
-
-<section id="large">
-  <div class="wrap">
-    <p class="kicker">Large systems</p>
-    <h2>10 systems where one generation is not enough.</h2>
-    <p class="sub">Each is a public repository with tests, CI and documentation. Most did not fit in a single model generation, so the factory grew an architect role that splits a system into modules with frozen interfaces and builds them in dependency order.</p>
-    <div class="large">
-      <a class="card" href="https://github.com/Trysac/u401-lsm-kv-engine"><h3>LSM key-value engine</h3><p>Pure Go embedded log-structured merge-tree key-value engine with write-ahead log, memtable, SSTables, Bloom filters, and crash recovery.</p><p style="margin-top:10px"><span class="tag">Go</span><code>u401-lsm-kv-engine</code></p></a>
-      <a class="card" href="https://github.com/Trysac/u402-linearizability-checker"><h3>Linearizability checker</h3><p>Deterministic linearizability checker for concurrent execution histories using Wing and Gong search with Lowe pruning, key partitioning, and minimal counterexample generation.</p><p style="margin-top:10px"><span class="tag">Go</span><code>u402-linearizability-checker</code></p></a>
-      <a class="card" href="https://github.com/Trysac/u403-wasm-interpreter"><h3>WebAssembly interpreter</h3><p>Zero-dependency WebAssembly MVP binary decoder, validator, and stack-based interpreter with explicit fuel metering and host imports.</p><p style="margin-top:10px"><span class="tag">Go</span><code>u403-wasm-interpreter</code></p></a>
-      <a class="card" href="https://github.com/Trysac/u404-cdcl-sat-solver"><h3>CDCL SAT solver</h3><p>Pure-Python CDCL SAT solver with two-watched-literals, 1-UIP learning, DRAT proofs, and assumptions.</p><p style="margin-top:10px"><span class="tag">Python</span><code>u404-cdcl-sat-solver</code></p></a>
-      <a class="card" href="https://github.com/Trysac/u405-crdt-json"><h3>JSON CRDT</h3><p>Conflict-free replicated JSON document with maps, RGA sequences, PN-counters, state-vector sync, and binary encoding.</p><p style="margin-top:10px"><span class="tag">TypeScript</span><code>u405-crdt-json</code></p></a>
-      <a class="card" href="https://github.com/Trysac/u406-linear-regex"><h3>Linear-time regex engine</h3><p>Linear-time regular expression engine in TypeScript implementing a ReDoS-safe RE2 subset via Pike VM and lazy DFA.</p><p style="margin-top:10px"><span class="tag">TypeScript</span><code>u406-linear-regex</code></p></a>
-      <a class="card" href="https://github.com/Trysac/u407-formula-engine"><h3>Spreadsheet formula engine</h3><p>Zero-dependency spreadsheet formula engine in TypeScript with A1 reference parsing, incremental recalculation via dependency DAG, and cycle detection.</p><p style="margin-top:10px"><span class="tag">TypeScript</span><code>u407-formula-engine</code></p></a>
-      <a class="card" href="https://github.com/Trysac/u408-datalog-engine"><h3>Datalog engine</h3><p>In-memory stratified Datalog engine in pure Python with semi-naive evaluation, DRed incremental view updates, aggregates, and derivation explanations.</p><p style="margin-top:10px"><span class="tag">Python</span><code>u408-datalog-engine</code></p></a>
-      <a class="card" href="https://github.com/Trysac/u409-columnar-sql-engine"><h3>Columnar SQL engine</h3><p>Embeddable columnar SQL query engine in Go with vectorized batch execution, a rule-based optimizer, CSV tables and three-valued NULL logic.</p><p style="margin-top:10px"><span class="tag">Go</span><code>u409-columnar-sql-engine</code></p></a>
-      <a class="card" href="https://github.com/Trysac/u410-git-objects"><h3>Git object store</h3><p>Pure Python zero-dependency reader and writer for Git object stores, packed refs, and packfiles v2.</p><p style="margin-top:10px"><span class="tag">Python</span><code>u410-git-objects</code></p></a>
-    </div>
-    <p class="honest"><b>What happened, as it happened.</b> All 10 were delivered: 1 in one generation, 6 after fixing gaps in the line itself, and the last 4 only after the architect re-planned them into 22 modules. 5 of the 10 were delivered by the line with no human fix; 4 conformance modules are held for review. Every hand fix is recorded as an intervention, 60 so far across all runs, and excluded from the autonomous rate. Model API cost of all 10: $34.</p>
-  </div>
-</section>
 
 <section id="how">
   <div class="wrap">
@@ -352,16 +335,52 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 13px; border-top:
   </div>
 </section>
 
+<section id="existing">
+  <div class="wrap">
+    <p class="kicker">Existing code</p>
+    <h2>It also reads code it did not write.</h2>
+    <p class="sub">Most software work starts from a system that already exists. The factory reads it read-only and never modifies the source. It is analyzed with authorization, on model providers that neither train on nor retain the inputs. Every file is accounted for before a survey counts.</p>
+    <div class="shows">
+      <div><h3>Split review · running</h3><p>The codebase is divided into folder tasks that run in parallel. A file too large for one pass is split into sections instead of being dropped, so every file reaches a reader. 16 tasks of one multi-service codebase were accepted in 27 hours, 13 on the first attempt; model API cost $0.67 per accepted task, rejected answers included.</p></div>
+      <div><h3>Coverage per item · measured</h3><p>Each task lists the files it read and the files it excluded, with the reason for each exclusion. Coverage is measured per item, and a task below full coverage is reviewed again before it counts.</p></div>
+      <div><h3>Live board · running</h3><p>A board shows the tasks in progress, what each one covers, and which are waiting for an audit, so a reader can follow the review while it runs.</p></div>
+    </div>
+    <p class="sub">Next: a functional survey, from the reviewed parts to what the system does for its users, and then improvements, which become specifications and go through the same gates, audit and human review as new code.</p>
+    <p class="honest"><b>Nothing counts until it is audited.</b> Every task is checked against the repository itself, including whether it accounts for every file. A task gets up to three attempts; if all three fail, the factory moves on and records the limitation and what it cost. So far 3 tasks needed a second or third attempt and none ran out of attempts.</p>
+  </div>
+</section>
+
+<section id="large">
+  <div class="wrap">
+    <p class="kicker">Large systems</p>
+    <h2>10 systems where one generation is not enough.</h2>
+    <p class="sub">Each is a public repository with tests, CI and documentation. Most did not fit in a single model generation, so the factory grew an architect role that splits a system into modules with frozen interfaces and builds them in dependency order. I designed the factory and its architect role; the code was generated and verified by it.</p>
+    <div class="large">
+      <a class="card" href="https://github.com/Trysac/u401-lsm-kv-engine"><h3>LSM key-value engine</h3><p>Pure Go embedded log-structured merge-tree key-value engine with write-ahead log, memtable, SSTables, Bloom filters, and crash recovery.</p><p style="margin-top:10px"><span class="tag">Go</span><code>u401-lsm-kv-engine</code></p></a>
+      <a class="card" href="https://github.com/Trysac/u402-linearizability-checker"><h3>Linearizability checker</h3><p>Deterministic linearizability checker for concurrent execution histories using Wing and Gong search with Lowe pruning, key partitioning, and minimal counterexample generation.</p><p style="margin-top:10px"><span class="tag">Go</span><code>u402-linearizability-checker</code></p></a>
+      <a class="card" href="https://github.com/Trysac/u403-wasm-interpreter"><h3>WebAssembly interpreter</h3><p>Zero-dependency WebAssembly MVP binary decoder, validator, and stack-based interpreter with explicit fuel metering and host imports.</p><p style="margin-top:10px"><span class="tag">Go</span><code>u403-wasm-interpreter</code></p></a>
+      <a class="card" href="https://github.com/Trysac/u404-cdcl-sat-solver"><h3>CDCL SAT solver</h3><p>Pure-Python CDCL SAT solver with two-watched-literals, 1-UIP learning, DRAT proofs, and assumptions.</p><p style="margin-top:10px"><span class="tag">Python</span><code>u404-cdcl-sat-solver</code></p></a>
+      <a class="card" href="https://github.com/Trysac/u405-crdt-json"><h3>JSON CRDT</h3><p>Conflict-free replicated JSON document with maps, RGA sequences, PN-counters, state-vector sync, and binary encoding.</p><p style="margin-top:10px"><span class="tag">TypeScript</span><code>u405-crdt-json</code></p></a>
+      <a class="card" href="https://github.com/Trysac/u406-linear-regex"><h3>Linear-time regex engine</h3><p>Linear-time regular expression engine in TypeScript implementing a ReDoS-safe RE2 subset via Pike VM and lazy DFA.</p><p style="margin-top:10px"><span class="tag">TypeScript</span><code>u406-linear-regex</code></p></a>
+      <a class="card" href="https://github.com/Trysac/u407-formula-engine"><h3>Spreadsheet formula engine</h3><p>Zero-dependency spreadsheet formula engine in TypeScript with A1 reference parsing, incremental recalculation via dependency DAG, and cycle detection.</p><p style="margin-top:10px"><span class="tag">TypeScript</span><code>u407-formula-engine</code></p></a>
+      <a class="card" href="https://github.com/Trysac/u408-datalog-engine"><h3>Datalog engine</h3><p>In-memory stratified Datalog engine in pure Python with semi-naive evaluation, DRed incremental view updates, aggregates, and derivation explanations.</p><p style="margin-top:10px"><span class="tag">Python</span><code>u408-datalog-engine</code></p></a>
+      <a class="card" href="https://github.com/Trysac/u409-columnar-sql-engine"><h3>Columnar SQL engine</h3><p>Embeddable columnar SQL query engine in Go with vectorized batch execution, a rule-based optimizer, CSV tables and three-valued NULL logic.</p><p style="margin-top:10px"><span class="tag">Go</span><code>u409-columnar-sql-engine</code></p></a>
+      <a class="card" href="https://github.com/Trysac/u410-git-objects"><h3>Git object store</h3><p>Pure Python zero-dependency reader and writer for Git object stores, packed refs, and packfiles v2.</p><p style="margin-top:10px"><span class="tag">Python</span><code>u410-git-objects</code></p></a>
+    </div>
+    <p class="honest"><b>What happened, as it happened.</b> All 10 were delivered: 7 in one generation, and the last 3 after the architect re-planned them into 22 modules. 5 of the 10 were delivered by their line (the same pipeline run with one model provider) with no human fix; 4 conformance modules are held for review. Every hand fix of a line's output is recorded as an intervention, 137 so far across all runs, and excluded from the autonomous rate. Model API cost of all 10: $34.</p>
+  </div>
+</section>
+
 <section id="compare">
   <div class="wrap">
     <p class="kicker">Measured on four providers</p>
     <h2>Same pipeline, same gates, different models.</h2>
-    <p class="sub">The factory is model-agnostic, tested on four providers. Each assembly line runs the same specification format, gates and audit; only the models change. Every line has finished its run. Every figure comes from the factory's ledger, not from price sheets.</p>
+    <p class="sub">The factory is model-agnostic, tested on four providers. Each assembly line runs the same specification format, gates and audit; only the models change. Every line has finished its run. The table compares each line's benchmark run: 100 utility projects each on Anthropic, Gemini and DeepSeek, and 59 projects in thirteen languages on Vertex AI. Work the lines did after these runs is counted in the totals below, not in this table. Every figure comes from the factory's ledger, not from price sheets.</p>
     <div class="compare-scroll" role="region" aria-label="Comparison of the four lines, scrolls sideways on small screens" tabindex="0">
     <div class="compare" role="table" aria-label="Anthropic, Gemini, DeepSeek and Vertex AI lines compared">
       <div class="row head" role="row"><span role="columnheader"></span><span role="columnheader">Anthropic</span><span role="columnheader">Gemini</span><span role="columnheader">DeepSeek</span><span role="columnheader">Vertex AI</span></div>
       <div class="row" role="row"><span role="rowheader">Delivered of the projects started</span><span role="cell">100 of 100</span><span role="cell">100 of 100</span><span role="cell">100 of 100</span><span role="cell">59 of 59</span></div>
-      <div class="row" role="row"><span role="rowheader">Delivered with no human fix</span><span role="cell">100</span><span role="cell">81</span><span role="cell">96</span><span role="cell">38</span></div>
+      <div class="row" role="row"><span role="rowheader">Delivered with no human fix</span><span role="cell">100</span><span role="cell">84</span><span role="cell">98</span><span role="cell">39</span></div>
       <div class="row" role="row"><span role="rowheader">Model API cost per project</span><span role="cell">$0.94</span><span role="cell">$0.27</span><span role="cell">$0.12</span><span role="cell">$1.43</span></div>
       <div class="row" role="row"><span role="rowheader">Median time to pull request</span><span role="cell">2.6 h</span><span role="cell">0.3 h</span><span role="cell">0.6 h</span><span role="cell">1.6 h</span></div>
     </div>
@@ -377,20 +396,21 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 13px; border-top:
           <li>DeepSeek: generation <code>deepseek-v4-pro</code> (DeepSeek-V4-Pro-0813) at $1.32 / $3.96 before the 50 % off-peak discount; correction, audit and documentation <code>deepseek-flash</code> (DeepSeek-V4.1-Flash-1017) at $0.30 / $1.20.</li>
           <li>Vertex AI: generation <code>google/gemini-4-argon</code> at $4.00 / $20.00, streamed, three requests in parallel; correction and audit <code>google/gemini-3.8-flash</code>; documentation <code>google/gemini-3.1-flash-lite</code>.</li>
         </ul>
-        <p>List prices in USD per 1M tokens, input / output, as of 2026-11-18.</p>
+        <p>List prices in USD per 1M tokens, input / output, as of 2026-12-18.</p>
         <h4>Work items</h4>
-        <p>A work item is one entry in the factory's ledger: each project a line started (359 in the table above), each relaunch of a project or project built outside its run's line (10), each large system (10) and each of the 22 modules its architect planned, and each Unreal Engine toolset (4), 405 in all. 334 of them were delivered with no human fix (82%). The table counts only the projects each line started, so it shows 315 of 359.</p>
+        <p>A work item is one entry in the factory's ledger: each project a line started (359 in the table above), each relaunch, meaning a project built a second time or on a line other than its run's (10), each large system (10) and each of the 22 modules its architect planned, each Unreal Engine toolset (4), and each item of the runs that followed (423), 828 in all. 689 of them were delivered with no human fix (83%). The table counts only the projects each line started, so it shows 321 of 359.</p>
         <h4>More measured figures</h4>
         <ul>
           <li>Average lines per project (code / tests): Anthropic 662 / 610, Gemini 479 / 366, DeepSeek 446 / 413, Vertex AI 1213 / 593.</li>
           <li>Where the money goes: Anthropic 64 % generation, 17 % correction; Gemini 12 % generation, 70 % correction; DeepSeek 38 % generation, 31 % correction; Vertex AI 37 % generation, 51 % correction.</li>
-          <li>2,604 model calls in all, each logged with tokens and cost; 1,769 tests guard the factory itself.</li>
+          <li>4,655 model calls in all, each logged with tokens and cost; 2,614 tests guard the factory itself.</li>
           <li>Output languages: thirteen, Python, TypeScript, Go, Java, Kotlin, Scala, C#, C++, Rust, PHP, Ruby, Elixir and Dart, each under the same kinds of gates; web applications are built with Vite and React under end-to-end, accessibility and Lighthouse gates.</li>
         </ul>
         <h4>Notes</h4>
-        <p>Gemini generates almost for free, so its cost sits in correction. On 19 projects its low-cost correction model could not close defects of a few lines; they were finished by hand, and each hand fix is recorded as an intervention (this page said 84 by the pipeline alone before later fixes were recorded). Gemini's audit was also far cheaper and reported fewer findings, which reads as a less demanding reviewer rather than better code.</p>
-        <p>DeepSeek runs only in its off-peak price window, at half price, and is the cheapest line: it finished all 100 projects, 96 with no human fix. Vertex AI puts code quality before cost and took the factory beyond Python, TypeScript and Go: its 60 projects span thirteen languages, each new language with its own template and gates. Its generation runs on a stronger model, which shows in larger projects, and most of its spend goes to correction. 59 were built on Vertex AI and one Ruby project on the Anthropic line, which is why the Vertex AI column shows 59; the catalog lists all 60. New languages needed more hand fixes: 38 of the 59 were delivered with no human fix, and every hand fix is recorded.</p>
+        <p>Gemini generates almost for free, so its cost sits in correction. On 16 projects its low-cost correction model could not close defects of a few lines; they were finished by hand, and each hand fix is recorded as an intervention. Gemini's audit was also far cheaper and reported fewer findings, which reads as a less demanding reviewer rather than better code.</p>
+        <p>DeepSeek runs only in its off-peak price window, at half price, and is the cheapest line: it finished all 100 projects, 98 with no human fix. Vertex AI puts code quality before cost and took the factory beyond Python, TypeScript and Go: its 60 projects span thirteen languages, each new language with its own template and gates. Its generation runs on a stronger model, which shows in larger projects, and most of its spend goes to correction. 59 were built on Vertex AI and one Ruby project on the Anthropic line, which is why the Vertex AI column shows 59; the catalog lists all 60. New languages needed more hand fixes: 39 of the 59 were delivered with no human fix, and every hand fix is recorded.</p>
         <p>All times use one definition: the median from submission to the model until the pull request opens, recomputed from the ledger. Earlier figures on this page were computed differently and are replaced.</p>
+        <p>The factory kept building after these six runs: 423 more work items, among them multi-module SaaS systems, agent-skill packs and utilities. 158 of their 168 projects are delivered so far (45 utilities, 76 agent-skill packs and 37 SaaS systems), 117 with no human fix; a system built in modules counts once every module is delivered. They are counted in the headline and the work-item totals above, not in the catalog or the per-line table.</p>
         <p>Lines for OpenRouter and two self-hosted lines (a rented cloud GPU and a local laptop GPU) are built on the same pipeline and gates and have not run yet. Confidential client projects are routed only to providers that do not train on inputs and offer zero data retention, and every dependency is checked against a license profile.</p>
       </div>
     </details>
@@ -422,7 +442,7 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 13px; border-top:
       <a class="card" href="https://github.com/Trysac/u071-secrets-precommit"><code>u071-secrets-precommit</code><h3 style="margin:10px 0 6px">Security and compliance</h3><p>Fast secret detector for pre-commit hooks in Go: ten RE2 rules, JSON team rules, entropy checks, allowlists and output that never prints a secret</p><p style="margin-top:10px"><span class="tag">Go</span></p></a>
       <a class="card" href="https://github.com/Trysac/u032-llm-judge"><code>u032-llm-judge</code><h3 style="margin:10px 0 6px">AI evaluation and quality</h3><p>LLM-as-judge with versioned rubrics, strict per-criterion score parsing with one bounded re-ask, and quadratic weighted kappa calibration</p><p style="margin-top:10px"><span class="tag">Python</span></p></a>
     </div>
-    <p class="more"><a href="catalog.html">See all 374 delivered projects in the catalog →</a></p>
+    <p class="more"><a href="catalog.html">See the 374 projects of the six benchmark runs in the catalog →</a> The 158 delivered in later runs are counted in the totals.</p>
   </div>
 </section>
 
@@ -436,6 +456,7 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 13px; border-top:
         <a class="btn" href="https://www.linkedin.com/in/jose-miguel-gomez-architect">LinkedIn</a>
         <a class="btn" href="https://github.com/Trysac">GitHub</a>
       </div>
+      <p>Full profile and CV → <a href="https://josemiguelgomez.dev">josemiguelgomez.dev</a></p>
     </div>
   </div>
 </section>
@@ -443,8 +464,8 @@ footer { padding: 32px 0 48px; color: var(--muted); font-size: 13px; border-top:
 
 <footer>
   <div class="wrap">
-    <div>Designed and operated by <strong>José Miguel Gómez</strong>, Senior Software Engineer and AI Engineer · <a href="mailto:jmgomezsac@gmail.com">Email</a> · <a href="https://github.com/Trysac">GitHub</a> · <a href="https://www.linkedin.com/in/jose-miguel-gomez-architect">LinkedIn</a></div>
-    <div class="note">The factory's source code, prompts, rules and operating data are private. Every figure on this page comes from the factory's measured ledger as of 2026-11-18.</div>
+    <div>Designed and operated by <strong>José Miguel Gómez</strong>, Senior Software Engineer and AI Engineer · <a href="https://josemiguelgomez.dev">Portfolio</a> · <a href="mailto:jmgomezsac@gmail.com">Email</a> · <a href="https://github.com/Trysac">GitHub</a> · <a href="https://www.linkedin.com/in/jose-miguel-gomez-architect">LinkedIn</a></div>
+    <div class="note">The factory's source code, prompts, rules and operating data are private. Every figure on this page comes from the factory's measured ledger as of 2026-12-18.</div>
   </div>
 </footer>
 
