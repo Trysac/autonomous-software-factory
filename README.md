@@ -14,7 +14,7 @@ Figures as of 2026-12-18, read from the factory's ledger (the same numbers as [t
 
 All work per line, each project counted once on the line that delivered it (the lines add up to the 535):
 
-| | Anthropic | Gemini | DeepSeek | Vertex AI | GLM | All lines |
+| | Anthropic | Gemini | DeepSeek | Vertex AI | Huawei Cloud | All lines |
 |---|---|---|---|---|---|---|
 | Delivered of started | 180 of 181 | 109 of 110 | 100 of 100 | 116 of 121 | 30 of 30 | 535 of 542 |
 | With no human fix | 169 | 92 | 98 | 84 | 11 | 454 |
