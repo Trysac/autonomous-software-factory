@@ -6,20 +6,20 @@ software overnight, with a human approving what gets built and reviewing every p
 **Live page:** https://trysac.github.io/autonomous-software-factory/
 
 <!-- fabrica:kpis:start -->
-Figures as of 2026-12-18, read from the factory's ledger (the same numbers as [the live page](https://trysac.github.io/autonomous-software-factory/)):
+Figures as of 2026-12-19, read from the factory's ledger (the same numbers as [the live page](https://trysac.github.io/autonomous-software-factory/)):
 
-- **535 projects** delivered as pull requests, **494 of them open source** under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic; the other 41 are multi-module SaaS products kept private.
-- **84% delivered with no human fix** (696 of 831 work items: projects, relaunches, modules and later runs). Every hand fix is recorded as an intervention (137 so far) and excluded from that rate.
+- **546 projects** delivered as pull requests, **495 of them open source** under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic; the other 51 are multi-module SaaS products kept private.
+- **84% delivered with no human fix** (721 of 860 work items: projects, relaunches, modules and later runs). Every hand fix is recorded as an intervention (143 so far) and excluded from that rate.
 <!-- fabrica:kpis:end -->
 
-All work per line, each project counted once on the line that delivered it (the lines add up to the 535):
+All work per line, each project counted once on the line that delivered it (the lines add up to the 546):
 
 | | Anthropic | Gemini | DeepSeek | Vertex AI | Huawei Cloud | All lines |
 |---|---|---|---|---|---|---|
-| Delivered of started | 180 of 181 | 109 of 110 | 100 of 100 | 116 of 121 | 30 of 30 | 535 of 542 |
-| With no human fix | 169 | 92 | 98 | 84 | 11 | 454 |
-| Utilities / skill packs / SaaS | 120 / 43 / 17 | 109 / 0 / 0 | 100 / 0 / 0 | 59 / 33 / 24 | 30 / 0 / 0 | 418 / 76 / 41 |
-| API cost per delivered project | $1.28 | $0.56 | $0.12 | $2.52 | $1.74 | $1.21 |
+| Delivered of started | 188 of 189 | 110 of 110 | 100 of 100 | 118 of 121 | 30 of 30 | 546 of 550 |
+| With no human fix | 177 | 93 | 98 | 86 | 11 | 465 |
+| Utilities / skill packs / SaaS | 120 / 43 / 25 | 110 / 0 / 0 | 100 / 0 / 0 | 59 / 33 / 26 | 30 / 0 / 0 | 419 / 76 / 51 |
+| API cost per delivered project | $1.32 | $0.56 | $0.12 | $2.47 | $1.74 | $1.22 |
 
 Benchmark runs (like-for-like work: 100 utilities each on Anthropic, Gemini and DeepSeek, 59 in thirteen languages
 on Vertex AI):
