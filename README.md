@@ -6,23 +6,28 @@ software overnight, with a human approving what gets built and reviewing every p
 **Live page:** https://trysac.github.io/autonomous-software-factory/
 
 <!-- fabrica:kpis:start -->
-Figures as of 2026-12-01, read from GitHub and the factory's ledger (the same numbers as [the portfolio](https://josemiguelgomez.dev/en/)):
+Figures as of 2026-12-18, read from the factory's ledger (the same numbers as [the live page](https://trysac.github.io/autonomous-software-factory/)):
 
-- **374 projects** built by the factory, public on GitHub under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic.
-- **82% delivered with no human fix** (334 of 405 work items: projects, relaunches and modules; ledger closed 2026-11-18). Every hand fix is recorded as an intervention (60 so far) and excluded from that rate.
+- **535 projects** delivered as pull requests, **494 of them open source** under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic; the other 41 are multi-module SaaS products kept private.
+- **84% delivered with no human fix** (696 of 831 work items: projects, relaunches, modules and later runs). Every hand fix is recorded as an intervention (137 so far) and excluded from that rate.
 <!-- fabrica:kpis:end -->
 
-Per-line figures from the ledger closed 2026-11-18:
+All work per line, each project counted once on the line that delivered it (the lines add up to the 535):
 
-- Anthropic: 100 of 100 utilities delivered, all with no human fix, USD 0.94 of API cost per project.
-- Gemini: 100 of 100 delivered, 81 with no human fix, USD 0.27 per project.
-- DeepSeek: 100 of 100 delivered, 96 with no human fix, USD 0.12 per project; calls only in DeepSeek's off-peak
-  window at half price.
-- Vertex AI: 59 of 59 delivered, 38 with no human fix, USD 1.43 per project; generation on a stronger model puts
-  code quality before cost. Its run took the factory to thirteen languages: Python, TypeScript, Go, Java, Kotlin,
-  Scala, C#, C++, Rust, PHP, Ruby, Elixir and Dart (one more project of that run was built on the Anthropic line).
-- Median time from submission to pull request, one definition for every line: Anthropic 2.6 h, Gemini 0.3 h,
-  DeepSeek 0.6 h, Vertex AI 1.6 h.
+| | Anthropic | Gemini | DeepSeek | Vertex AI | GLM | All lines |
+|---|---|---|---|---|---|---|
+| Delivered of started | 180 of 181 | 109 of 110 | 100 of 100 | 116 of 121 | 30 of 30 | 535 of 542 |
+| With no human fix | 169 | 92 | 98 | 84 | 11 | 454 |
+| Utilities / skill packs / SaaS | 120 / 43 / 17 | 109 / 0 / 0 | 100 / 0 / 0 | 59 / 33 / 24 | 30 / 0 / 0 | 418 / 76 / 41 |
+| API cost per delivered project | $1.28 | $0.56 | $0.12 | $2.52 | $1.74 | $1.21 |
+
+Benchmark runs (like-for-like work: 100 utilities each on Anthropic, Gemini and DeepSeek, 59 in thirteen languages
+on Vertex AI):
+
+- Delivered with no human fix: 100, 84, 98 and 39; API cost per project: $0.94, $0.27, $0.12 and $1.43.
+- Median time from submission to pull request, one definition for every line: 2.6 h, 0.3 h, 0.6 h and 1.6 h.
+- The Vertex AI run took the factory to thirteen languages: Python, TypeScript, Go, Java, Kotlin, Scala, C#, C++,
+  Rust, PHP, Ruby, Elixir and Dart (its 60th project, in Ruby, was built on the Anthropic line).
 - Large systems: 10 size-L systems, from a SQL engine to a WebAssembly interpreter; the last 4 were re-planned by
   the architect into 22 modules. Unreal Engine agent toolsets: 4 of 4 delivered.
 - Coming lines, built but not yet run: OpenRouter, and two self-hosted lines (a rented cloud GPU and a local
