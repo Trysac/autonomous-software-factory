@@ -12,6 +12,8 @@ Figures as of 2026-12-19, read from the factory's ledger (the same numbers as [t
 - **84% delivered with no human fix** (722 of 860 work items: projects, relaunches, modules and later runs). Every hand fix is recorded as an intervention (143 so far) and excluded from that rate.
 <!-- fabrica:kpis:end -->
 
+The 495 are 419 utilities and 76 agent-skill packs; the other 24 `sk` repositories on the profile are not counted. For the 52 SaaS systems, delivered means that their server modules passed the gates, not that a finished product is in operation.
+
 All work per line, each project counted once on the line that delivered it (the lines add up to the 547):
 
 | | Anthropic | Gemini | DeepSeek | Vertex AI | Huawei Cloud | All lines |
