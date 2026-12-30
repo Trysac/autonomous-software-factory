@@ -33,8 +33,9 @@ on Vertex AI):
   Rust, PHP, Ruby, Elixir and Dart (its 60th project, in Ruby, was built on the Anthropic line).
 - Large systems: 10 size-L systems, from a SQL engine to a WebAssembly interpreter; the last 4 were re-planned by
   the architect into 22 modules. Unreal Engine agent toolsets: 4 of 4 delivered.
-- Coming lines, built but not yet run: OpenRouter, and two self-hosted lines (a rented cloud GPU and a local
-  laptop GPU).
+- Coming line, built but not yet run: OpenRouter.
+- Self-hosted open-weight models were also tried, on a laptop and on a rented cloud GPU, and are not a production
+  line: the page explains what was observed and where they do fit. They are not in the figures above.
 - The page also describes the factory's roles: analyst, architect, generator, fixer, auditor, docs writer,
   security engineer and visual QA, and the deterministic planner, gates, publisher, release manager and
   maintenance.
