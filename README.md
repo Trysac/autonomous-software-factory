@@ -6,22 +6,23 @@ software overnight, with a human approving what gets built and reviewing every p
 **Live page:** https://trysac.github.io/autonomous-software-factory/
 
 <!-- fabrica:kpis:start -->
-Figures as of 2026-12-19, read from the factory's ledger (the same numbers as [the live page](https://trysac.github.io/autonomous-software-factory/)):
+Figures as of 2026-12-30, read from the factory's ledger (the same numbers as [the live page](https://trysac.github.io/autonomous-software-factory/)):
 
-- **547 projects** delivered as pull requests, **495 of them open source** under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic; the other 52 are multi-module SaaS products kept private.
-- **84% delivered with no human fix** (722 of 860 work items: projects, relaunches, modules and later runs). Every hand fix is recorded as an intervention (143 so far) and excluded from that rate.
+- **654 projects** delivered as pull requests, **588 of them open source** under the [`autonomous-software-factory`](https://github.com/Trysac?tab=repositories&q=topic%3Aautonomous-software-factory) topic; the other 66 are multi-module SaaS products kept private.
+- **93% automatic or with a minimal correction, 7% with a deeper human review** (951 and 66 of 1,017 delivered work items: projects, relaunches, modules and later runs). Minimal means a fix that touched only tests or configuration, or at most 25 lines of code; a security or data-isolation fault always counts as deeper. Every change is reviewed before the merge, and every hand fix is recorded as an intervention (302 so far).
 <!-- fabrica:kpis:end -->
 
-The 495 are 419 utilities and 76 agent-skill packs; the other 24 `sk` repositories on the profile are not counted. For the 52 SaaS systems, delivered means that their server modules passed the gates, not that a finished product is in operation.
+The 588 are 512 utilities and 76 agent-skill packs; the other 24 `sk` repositories on the profile are not counted. For the 66 SaaS systems, delivered means that their server modules passed the gates, not that a finished product is in operation.
 
-All work per line, each project counted once on the line that delivered it (the lines add up to the 547):
+All work per line, each project counted once on the line that delivered it (the lines add up to the 654):
 
 | | Anthropic | Gemini | DeepSeek | Vertex AI | Huawei Cloud | All lines |
 |---|---|---|---|---|---|---|
-| Delivered of started | 189 of 189 | 110 of 110 | 100 of 100 | 118 of 121 | 30 of 30 | 547 of 550 |
-| With no human fix | 178 | 93 | 98 | 86 | 11 | 466 |
-| Utilities / skill packs / SaaS | 120 / 43 / 26 | 110 / 0 / 0 | 100 / 0 / 0 | 59 / 33 / 26 | 30 / 0 / 0 | 419 / 76 / 52 |
-| API cost per delivered project | $1.31 | $0.56 | $0.12 | $2.47 | $1.74 | $1.22 |
+| Delivered of started | 265 of 265 | 110 of 110 | 130 of 139 | 119 of 121 | 30 of 30 | 654 of 665 |
+| Automatic or with a minimal correction | 244 | 103 | 118 | 103 | 27 | 595 |
+| With no human fix | 202 | 93 | 106 | 87 | 11 | 499 |
+| Utilities / skill packs / SaaS | 183 / 43 / 39 | 110 / 0 / 0 | 130 / 0 / 0 | 59 / 33 / 27 | 30 / 0 / 0 | 512 / 76 / 66 |
+| API cost per delivered project | $1.25 | $0.56 | $0.16 | $2.45 | $1.74 | $1.16 |
 
 Benchmark runs (like-for-like work: 100 utilities each on Anthropic, Gemini and DeepSeek, 59 in thirteen languages
 on Vertex AI):
